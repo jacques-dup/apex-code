@@ -1,0 +1,25 @@
+{
+  "name": "apex-code",
+  "displayName": "apex-code",
+  "description": "Apex code syntax grammar and syntax highlighting",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.106.1"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [{
+      "id": "apex",
+      "aliases": ["Apex", "apex"],
+      "extensions": [".cls", ".trigger"],
+      "configuration": "./language-configuration.json"
+    }],
+    "grammars": [{
+      "language": "apex",
+      "scopeName": "source.apex",
+      "path": "./syntaxes/apex.tmLanguage"
+    }]
+  }
+}
