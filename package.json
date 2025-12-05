@@ -3,6 +3,21 @@
   "displayName": "apex-code",
   "description": "Apex code syntax grammar and syntax highlighting",
   "version": "0.0.1",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jacques-dup/apex-code"
+  },
+  "author": {
+    "name": "jacques-dup",
+    "url": "https://github.com/jacques-dup"
+  },
+  "license": "MIT",
+  "keywords": [
+    "apex",
+    "salesforce",
+    "syntax",
+    "highlighting"
+  ],
   "engines": {
     "vscode": "^1.106.1"
   },
